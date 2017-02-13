@@ -5,12 +5,12 @@ Welcome to the Uliticampy_Clone wiki!
 
 *** Panels
 ||Name
-||Top
-||Bottom
-||Left
-||Right
-||Front
-||Back
+|[[https://github.com/Arleseydiver/Uliticampy_Clone/blob/master/WikiImages/Top.JPG]]|Top
+|[[https://github.com/Arleseydiver/Uliticampy_Clone/blob/master/WikiImages/Bottom.JPG]]|Bottom
+|[[https://github.com/Arleseydiver/Uliticampy_Clone/blob/master/WikiImages/Left.JPG]]|Left
+|[[https://github.com/Arleseydiver/Uliticampy_Clone/blob/master/WikiImages/Right.JPG]]|Right
+|[[https://github.com/Arleseydiver/Uliticampy_Clone/blob/master/WikiImages/Front.JPG]]|Front
+|[[https://github.com/Arleseydiver/Uliticampy_Clone/blob/master/WikiImages/Back.JPG]]|Back
 |[[https://github.com/Arleseydiver/Uliticampy_Clone/blob/master/WikiImages/PrintBed.JPG]]|Print Bed
 
 *** Printed Parts
