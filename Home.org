@@ -11,7 +11,7 @@ Welcome to the Uliticampy_Clone wiki!
 ||Right
 ||Front
 ||Back
-||Print Bed
+|[[https://github.com/Arleseydiver/Uliticampy_Clone/blob/master/WikiImages/PrintBed.JPG]]|Print Bed
 
 *** Printed Parts
 ||Name|Number
