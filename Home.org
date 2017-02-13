@@ -4,12 +4,24 @@ Welcome to the Uliticampy_Clone wiki!
 * Bill of Materials
 
 *** Panels
+||Name
+||Top
+||Bottom
+||Left
+||Right
+||Front
+||Back
+||Print Bed
 
 *** Printed Parts
+||Name|Number
+
 
 *** Materials
+||Name|Number
 
 *** Electronics
+||Name|Number
 
 *** Smooth Rods 
 ||Name|Number|Length
@@ -18,12 +30,28 @@ Welcome to the Uliticampy_Clone wiki!
 ||6mm Smooth Rods|2|330mm
 ||12mm Smooth Rods|2|345mm
 
-|-
-
 *** Motors
+||Name|Number
 
 *** Cables
+||Name|Number
 
 *** Nuts & Bolts
+||Number|Name
+||16|	3mm Washer
+||60|	3mm Nut
+||4|	3mm Self-locking Nut
+||3|	M3 X 12mm Bolt
+||30|	M3 X 30mm Bolt
+||8|	M3 X 25mm Bolt
+||12|	M3 X 18mm Bolt
+||3|	M3 X 35mm Bolt
+||1|	M3 X 20mm Bolt
+||35|	M3 X 16mm Countersunk Screw
+||2|	M3 X 12mm Countersunk Screw
+||6|	M3 X 18mm Countersunk Screw
+||2|	8mm long spring
+||4|	4 X 10mm Bolt
 
 *** Firmware
+||Name
