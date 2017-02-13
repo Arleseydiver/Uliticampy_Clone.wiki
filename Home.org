@@ -1,0 +1,29 @@
+Welcome to the Uliticampy_Clone wiki!
+
+
+* Bill of Materials
+
+*** Panels
+
+*** Printed Parts
+
+*** Materials
+
+*** Electronics
+
+*** Smooth Rods 
+||Name|Number|Length
+||8mm Smooth Rods|2|378mm
+||8mm Smooth Rods|2|367mm
+||6mm Smooth Rods|2|330mm
+||12mm Smooth Rods|2|345mm
+
+|-
+
+*** Motors
+
+*** Cables
+
+*** Nuts & Bolts
+
+*** Firmware
