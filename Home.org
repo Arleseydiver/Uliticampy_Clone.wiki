@@ -27,7 +27,7 @@ Welcome to the Uliticampy_Clone wiki!
 ||Name|Number|Length
 ||8mm Smooth Rods|2|378mm
 ||8mm Smooth Rods|2|367mm
-||6mm Smooth Rods|2|330mm
+||8mm (TBC) Smooth Rods|2|330mm
 ||12mm Smooth Rods|2|345mm
 
 *** Motors
